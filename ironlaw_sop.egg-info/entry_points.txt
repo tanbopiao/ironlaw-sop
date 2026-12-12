@@ -1,2 +1,0 @@
-[console_scripts]
-ironlaw = ironlaw_sop.core:main
