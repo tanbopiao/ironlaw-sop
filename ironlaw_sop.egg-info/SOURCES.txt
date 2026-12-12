@@ -1,0 +1,11 @@
+LICENSE
+README.md
+pyproject.toml
+ironlaw_sop/__init__.py
+ironlaw_sop/core.py
+ironlaw_sop.egg-info/PKG-INFO
+ironlaw_sop.egg-info/SOURCES.txt
+ironlaw_sop.egg-info/dependency_links.txt
+ironlaw_sop.egg-info/entry_points.txt
+ironlaw_sop.egg-info/top_level.txt
+tests/test_ironlaw.py
